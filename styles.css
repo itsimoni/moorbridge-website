@@ -84,6 +84,23 @@ p { margin-bottom: 18px; }
 .assurance-layout { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 60px; }
 .assurance-layout img { width: min(100%, 430px); max-height: 360px; justify-self: center; object-fit: contain; }
 .assurance-layout .button { margin-top: 16px; }
+.safety-section { background: var(--paper); }
+.safety-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.safety-card { padding: 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); }
+.safety-card > span { display: block; margin-bottom: 15px; color: var(--blue); font-family: Arial, sans-serif; font-size: .75rem; font-weight: 700; letter-spacing: .12em; }
+.safety-card h3 { margin-bottom: 10px; font-size: 1.3rem; text-transform: uppercase; }
+.safety-card p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+.safety-source { margin: 25px 0 0; color: var(--muted); font-family: Arial, sans-serif; font-size: .86rem; }
+.safety-source a { color: var(--navy); font-weight: 700; text-underline-offset: 3px; }
+.faq-section { background: var(--white); }
+.faq-container { max-width: 900px; }
+.faq-container details { padding: 19px 4px; border-bottom: 1px solid var(--line); }
+.faq-container details:first-of-type { border-top: 1px solid var(--line); }
+.faq-container summary { position: relative; padding-right: 35px; color: var(--navy); cursor: pointer; font-family: 'Perpetua Titling MT', Georgia, serif; font-size: 1.3rem; line-height: 1.4; list-style: none; }
+.faq-container summary::-webkit-details-marker { display: none; }
+.faq-container summary::after { position: absolute; top: 0; right: 4px; content: '+'; color: var(--blue); font-family: Arial, sans-serif; font-size: 1.4rem; }
+.faq-container details[open] summary::after { content: '−'; }
+.faq-container details p { margin: 12px 35px 2px 0; color: var(--muted); font-size: 1.05rem; }
 
 .quiz-section { background: var(--navy); color: var(--white); }
 .quiz-section h2, .quiz-section .eyebrow { color: var(--white); }
@@ -136,6 +153,8 @@ p { margin-bottom: 18px; }
   .main-nav a { font-size: .75rem; }
   .split-layout, .assurance-layout { gap: 38px; }
   .benefit-card { min-height: 225px; padding: 25px; }
+  .safety-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .safety-card { padding: 20px; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
   .privacy-copy { grid-column: 1 / -1; }
 }
@@ -162,6 +181,8 @@ p { margin-bottom: 18px; }
   .section-art { max-height: 270px; }
   .benefit-grid { grid-template-columns: 1fr; border-radius: 12px; }
   .benefit-card { min-height: auto; padding: 25px; }
+  .safety-grid { grid-template-columns: 1fr; }
+  .faq-container summary { font-size: 1.15rem; }
   .section-heading { margin-bottom: 34px; }
   .section-heading > p:last-child { font-size: 1.05rem; }
   .wordmark { width: 130px; height: 80px; }
