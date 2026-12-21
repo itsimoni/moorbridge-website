@@ -100,47 +100,43 @@
     <section class="section quiz-section" id="quiz">
       <div class="container quiz-container">
         <div class="section-heading quiz-heading">
-          <p class="eyebrow">Get in touch</p>
-          <h2>File a new case</h2>
-          <p>Share a few details so the team can review your enquiry. The form takes about a minute.</p>
+          <p class="eyebrow">Case review</p>
+          <h2>Tell us what happened</h2>
         </div>
         <div class="form-card">
-          <div class="quiz-progress" aria-hidden="true"><div class="quiz-progress-bar" id="progressBar"></div></div>
-          <p class="progress-info"><span id="stepNum">Step 1</span> of 3</p>
+          <div class="form-success" id="submitSuccess" role="status" aria-live="polite" hidden>
+            <span class="success-mark" aria-hidden="true">✓</span>
+            <h3>Thank you</h3>
+            <p>Your enquiry has been submitted. A member of the Moorbridge team will review your case and contact you.</p>
+          </div>
           <form id="leadForm" novalidate>
-            <section class="step active" data-step="1" aria-labelledby="step-one-title">
-              <h3 id="step-one-title">How were you deceived?</h3>
-              <div class="option-grid">
-                <label class="option"><input type="radio" name="loss_place" value="Transfer to crypto wallet" required><span>Transfer to crypto wallet</span></label>
-                <label class="option"><input type="radio" name="loss_place" value="Bank transfer"><span>Bank transfer</span></label>
-                <label class="option"><input type="radio" name="loss_place" value="To electronic wallet"><span>To electronic wallet</span></label>
-                <label class="option"><input type="radio" name="loss_place" value="P2P transfer (cryptocurrency)"><span>P2P transfer (cryptocurrency)</span></label>
-              </div>
-              <div class="form-nav"><button type="button" class="button button-primary next">Next <span aria-hidden="true">→</span></button></div>
-            </section>
-            <section class="step" data-step="2" aria-labelledby="step-two-title">
-              <h3 id="step-two-title">Indicate the amount of loss</h3>
-              <div class="option-grid">
-                <label class="option"><input type="radio" name="amount" value="Up to 1000 dollars" required><span>Up to 1,000 dollars</span></label>
-                <label class="option"><input type="radio" name="amount" value="From 1000 to 5000 dollars"><span>1,000 to 5,000 dollars</span></label>
-                <label class="option"><input type="radio" name="amount" value="From 5000 and more"><span>5,000 dollars or more</span></label>
-                <label class="option"><input type="radio" name="amount" value="From 10000 and more"><span>10,000 dollars or more</span></label>
-              </div>
-              <div class="form-nav"><button type="button" class="button button-outline prev">Back</button><button type="button" class="button button-primary next">Next <span aria-hidden="true">→</span></button></div>
-            </section>
-            <section class="step" data-step="3" aria-labelledby="step-three-title">
-              <h3 id="step-three-title">How can we contact you?</h3>
-              <div class="contact-fields">
-                <label class="field"><span>First name</span><input type="text" name="name" autocomplete="given-name" placeholder="Your first name" required></label>
-                <label class="field"><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" placeholder="Your last name" required></label>
-                <label class="field full-field"><span>Email</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
-                <label class="field full-field"><span>Phone (with country code)</span><input type="tel" name="phone" autocomplete="tel" placeholder="+1 555 123 4567" required></label>
-                <label class="consent full-field"><input type="checkbox" name="consent" required><span>I agree to the <a href="#privacy">privacy information</a> below.</span></label>
-              </div>
-              <div class="form-nav"><button type="button" class="button button-outline prev">Back</button><button type="submit" class="button button-primary submit-button">Submit application</button></div>
-            </section>
+            <div class="contact-fields">
+              <label class="field full-field"><span>How were you deceived?</span>
+                <select name="loss_place" required>
+                  <option value="">Select a payment method</option>
+                  <option value="Transfer to crypto wallet">Transfer to crypto wallet</option>
+                  <option value="Bank transfer">Bank transfer</option>
+                  <option value="To electronic wallet">Electronic wallet</option>
+                  <option value="P2P transfer (cryptocurrency)">P2P cryptocurrency transfer</option>
+                </select>
+              </label>
+              <label class="field full-field"><span>Approximate amount lost</span>
+                <select name="amount" required>
+                  <option value="">Select an amount</option>
+                  <option value="Up to 1000 dollars">Up to 1,000 dollars</option>
+                  <option value="From 1000 to 5000 dollars">1,000 to 5,000 dollars</option>
+                  <option value="From 5000 to 10000 dollars">5,000 to 10,000 dollars</option>
+                  <option value="More than 10000 dollars">More than 10,000 dollars</option>
+                </select>
+              </label>
+              <label class="field"><span>First name</span><input type="text" name="name" autocomplete="given-name" required></label>
+              <label class="field"><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" required></label>
+              <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+              <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" required></label>
+              <label class="consent full-field"><input type="checkbox" name="consent" required><span>I agree to the <a href="#privacy">privacy information</a>.</span></label>
+            </div>
+            <div class="form-nav"><button type="submit" class="button button-primary submit-button">Submit case for review <span aria-hidden="true">→</span></button></div>
           </form>
-          <p class="form-security">Never provide passwords, verification codes, private keys or wallet recovery phrases.</p>
         </div>
       </div>
     </section>
