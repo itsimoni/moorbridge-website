@@ -1,30 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Thank You — Moorbridge</title>
-  <link rel="stylesheet" href="styles.css?v=5">
-  <style>
-    .thanks{min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(145deg,#eef1fa,#fff)}
-    .thanks__card{width:min(600px,100%);padding:48px;text-align:center;background:#fff;border-radius:24px;box-shadow:0 24px 60px rgba(23,41,99,.16)}
-    .thanks__icon{display:grid;place-items:center;width:76px;height:76px;margin:0 auto 22px;border-radius:50%;background:#172963;color:#fff;font-size:38px}
-    .thanks h1{margin:0 0 14px;color:#172963;font-size:40px}
-    .thanks p{margin:0 auto 26px;max-width:450px;color:#4b5563;line-height:1.65}
-    .thanks__actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-    @media(max-width:540px){.thanks{padding:16px}.thanks__card{padding:34px 20px;border-radius:18px}.thanks h1{font-size:31px}.thanks__actions{flex-direction:column}.thanks__actions .btn{width:100%}}
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172963">
+  <title>Thank you | Moorbridge Cyber</title>
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
-<body>
-  <main class="thanks">
-    <section class="thanks__card">
-      <div class="thanks__icon" aria-hidden="true">✓</div>
-      <h1>Thank you!</h1>
-      <p>Your application has been received. A member of the Moorbridge team will review your case and contact you shortly.</p>
-      <div class="thanks__actions">
-        <a href="index.html" class="btn btn-primary">Return Home</a>
-        <a href="mailto:enquiries@moorbridgecyber.com" class="btn cta-mail">Email Us</a>
-      </div>
+<body class="thanks-page">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Moorbridge Cyber home"><img src="assets/svg/2.svg" alt="Moorbridge Cyber"></a>
+      <a class="main-nav nav-cta" href="index.html#quiz">File a new case</a>
+    </div>
+  </header>
+  <main class="thanks-main">
+    <section class="thanks-card" aria-labelledby="thanks-title">
+      <span class="thanks-mark" aria-hidden="true">✓</span>
+      <p class="eyebrow">Enquiry submitted</p>
+      <h1 id="thanks-title">Thank you</h1>
+      <p>Your application has been received. A member of the Moorbridge team will review your case and contact you.</p>
+      <a class="button button-primary" href="index.html">Return to Moorbridge <span aria-hidden="true">→</span></a>
     </section>
   </main>
 </body>

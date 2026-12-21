@@ -1,105 +1,172 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Legal assistance in recovering funds from unscrupulous brokers and online scammers. No upfront payment. Up to 72 hours. 920+ cases.">
-  <title>Moorbridge — Refund</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Moorbridge cryptocurrency recovery information and case assessment.">
+  <meta name="theme-color" content="#172963">
+  <title>Moorbridge Cyber | Cryptocurrency Recovery</title>
+  <link rel="icon" type="image/svg+xml" href="assets/svg/2.svg">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
-  <div class="topbar">
-    <div class="container topbar__grid">
-      <a href="index.html" class="logo-link" aria-label="Moorbridge — home">
-        <svg class="logo" viewBox="0 0 360 84" role="img" aria-label="Moorbridge">
-          <defs><linearGradient id="logoGradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#6f82c5"/><stop offset="1" stop-color="#172963"/></linearGradient></defs>
-          <rect x="4" y="8" width="84" height="68" rx="12" fill="url(#logoGradient)"/>
-          <path d="M30 54l14-22 14 22M44 40v18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-          <text x="104" y="56" font-family="Inter,Segoe UI,Arial" font-size="30" font-weight="800" fill="#fff" letter-spacing=".5">Moor<tspan fill="#aeb9df">bridge</tspan></text>
-        </svg>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Moorbridge Cyber home">
+        <img src="assets/svg/2.svg" alt="Moorbridge Cyber">
       </a>
-      <div class="topbar__right">
-        <a href="license.html" class="btn">License</a>
-        <a href="mailto:enquiries@moorbridgecyber.com" class="btn btn-primary cta-mail">Email Us</a>
-      </div>
-    </div>
-  </div>
-
-  <header class="hero section">
-    <div class="container hero__grid">
-      <div class="hero__text">
-        <div class="badge">Legal Assistance</div>
-        <h1>We will return your money from&nbsp;fraudsters and&nbsp;unfair brokers</h1>
-        <p class="lead">No prepayments • Up to 72 hours • 920+ successful refunds</p>
-        <a href="#quiz" class="btn btn-primary btn-lg cta-form">Check Your Case</a>
-        <div class="trust">
-          <div class="trust__item"><span class="check">✓</span>Official</div>
-          <div class="trust__item"><span class="check">✓</span>Payment on Result</div>
-          <div class="trust__item"><span class="check">✓</span>Confidential</div>
-        </div>
-      </div>
-      <div class="hero__art" aria-hidden="true">
-        <div class="card-3d"><div class="card-3d__inner">
-          <div class="card-3d__emblem"></div><div class="card-3d__chip"></div>
-          <div class="card-3d__title">Moorbridge</div>
-          <div class="card-3d__rows">
-            <div class="row"><span>Status:</span><b>Active Claim</b></div>
-            <div class="row"><span>Term:</span><b>up to 72 hours</b></div>
-            <div class="row"><span>Cases:</span><b>920+</b></div>
-          </div>
-        </div></div>
-      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#why">Why Moorbridge</a>
+        <a href="#process">Our process</a>
+        <a class="nav-cta" href="#quiz">File a new case</a>
+      </nav>
+      <a class="mobile-cta" href="#quiz">Start a case</a>
     </div>
   </header>
 
-  <main id="quiz" class="section quiz">
-    <div class="container"><div class="quiz__wrap">
-      <div class="quiz__head"><h2 class="section__title">Check Your Case</h2><p class="muted">Fill out a short quiz — it will take 1 minute</p></div>
-      <div class="quiz__card glass">
-        <div class="quiz__progress"><div class="quiz__progress-bar" id="progressBar"></div></div>
-        <div class="quiz__progress-info"><span id="stepNum">Step 1</span> of 3</div>
-        <form id="leadForm" novalidate>
-          <section class="step active" data-step="1">
-            <h3>HOW WERE YOU DECEIVED?</h3>
-            <div class="grid">
-              <label class="opt"><input type="radio" name="loss_place" value="Transfer to crypto wallet" required> Transfer to crypto wallet</label>
-              <label class="opt"><input type="radio" name="loss_place" value="Bank transfer"> Bank transfer</label>
-              <label class="opt"><input type="radio" name="loss_place" value="To electronic wallet"> To electronic wallet</label>
-              <label class="opt"><input type="radio" name="loss_place" value="P2P transfer (cryptocurrency)"> P2P transfer (cryptocurrency)</label>
-            </div>
-            <div class="nav"><button type="button" class="btn btn-primary next">Next</button></div>
-          </section>
-          <section class="step" data-step="2">
-            <h3>Indicate the amount of loss</h3>
-            <div class="grid">
-              <label class="opt"><input type="radio" name="amount" value="Up to 1000 dollars" required> Up to 1000 dollars</label>
-              <label class="opt"><input type="radio" name="amount" value="From 1000 to 5000 dollars"> From 1000 to 5000 dollars</label>
-              <label class="opt"><input type="radio" name="amount" value="From 5000 and more"> From 5000 and more</label>
-              <label class="opt"><input type="radio" name="amount" value="From 10000 and more"> From 10000 and more</label>
-            </div>
-            <div class="nav"><button type="button" class="btn prev">Back</button><button type="button" class="btn btn-primary next">Next</button></div>
-          </section>
-          <section class="step" data-step="3">
-            <h3>How can we contact you?</h3>
-            <div class="grid grid-2">
-              <label class="fld"><span>First Name</span><input type="text" name="name" placeholder="Your First Name" required></label>
-              <label class="fld"><span>Last Name</span><input type="text" name="last_name" placeholder="Your Last Name" required></label>
-              <label class="fld grid-span-2"><span>Email</span><input type="email" name="email" placeholder="your@example.com" required></label>
-              <label class="fld grid-span-2"><span>Phone (with country code)</span><input type="tel" name="phone" placeholder="+1 555 123 4567" required></label>
-              <label class="chk grid-span-2"><input type="checkbox" name="consent" required> I agree with the <a href="#policy">privacy policy</a></label>
-            </div>
-            <div class="nav"><button type="button" class="btn prev">Back</button><button type="submit" class="btn btn-primary btn-lg">Submit Application</button></div>
-          </section>
-        </form>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true"><img src="assets/svg/Artboard 4.svg" alt=""></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Cryptocurrency recovery</p>
+        <h1>Your crypto isn't gone.<br><span>We can retrieve it.</span></h1>
+        <p class="hero-copy">Don't let your crypto stay out of reach. Submit a case report and let’s review the circumstances together.</p>
+        <a class="button button-primary" href="#quiz">Start your recovery <span aria-hidden="true">→</span></a>
+        <p class="hero-note">Every case is different. Recovery is not guaranteed.</p>
       </div>
-    </div></div>
+    </section>
+
+    <section class="section intro-section" id="about">
+      <div class="container split-layout">
+        <div>
+          <p class="eyebrow">About Moorbridge</p>
+          <h2>Expert cryptocurrency recovery solutions</h2>
+          <p>At Moorbridge, our professionals specialise in investigating lost or inaccessible cryptocurrencies. We use blockchain analysis and recovery techniques to assess the movement of digital assets and explain the options available for each case.</p>
+        </div>
+        <img class="section-art" src="assets/svg/1.svg" alt="Illustration about cryptocurrency security" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section process-section" id="process">
+      <div class="container split-layout process-layout">
+        <img class="section-art process-art" src="assets/png/Artboard 5.png" alt="Illustration for the recovery process" loading="lazy">
+        <div>
+          <p class="eyebrow">Our process</p>
+          <h2>Swift and secure recovery process</h2>
+          <p>We understand the urgency of accessing your funds. The process starts with an initial case review, followed by an investigation of the available records and transaction details. We aim to handle information carefully and explain what can realistically be done.</p>
+          <a class="text-link" href="#quiz">Tell us about your case <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section" id="why">
+      <div class="container">
+        <div class="section-heading">
+          <img class="wordmark" src="assets/svg/3.svg" alt="Moorbridge Cyber">
+          <p>Financial and digital asset recovery support, with a focus on clear communication and careful investigation.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card"><span class="benefit-number">01</span><h3>Case review</h3><p>We review the circumstances and records you provide before discussing next steps.</p></article>
+          <article class="benefit-card"><span class="benefit-number">02</span><h3>Blockchain analysis</h3><p>Transaction details can help explain where digital assets moved after they were sent.</p></article>
+          <article class="benefit-card"><span class="benefit-number">03</span><h3>Clear communication</h3><p>We aim to explain the process and keep you informed as a case is assessed.</p></article>
+          <article class="benefit-card"><span class="benefit-number">04</span><h3>Data care</h3><p>Share only information relevant to your case. Never send passwords or wallet recovery phrases.</p></article>
+          <article class="benefit-card"><span class="benefit-number">05</span><h3>Evidence-led approach</h3><p>Case suitability depends on the available evidence and the circumstances of the loss.</p></article>
+          <article class="benefit-card"><span class="benefit-number">06</span><h3>No recovery guarantee</h3><p>Following transactions does not give an investigator control of funds. Recovery cannot be promised.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section investigation-section" id="investigation">
+      <div class="container narrow-content">
+        <p class="eyebrow">Investigations</p>
+        <h2>Comprehensive investigation</h2>
+        <p>Online scams can involve complex transaction paths and false trading platforms. An investigation may review the information and records available to help understand what happened and identify possible next steps. Any outcome depends on the circumstances of the case.</p>
+      </div>
+    </section>
+
+    <section class="section assurance-section">
+      <div class="container assurance-layout">
+        <div>
+          <p class="eyebrow">Our fees</p>
+          <h2>No win, no fee assurance</h2>
+          <p>Our service is presented on a ‘No Win, No Fee’ basis. Any fees and service terms should be confirmed in writing before work begins. A successful recovery is never guaranteed.</p>
+          <a class="button button-light" href="#quiz">Request a case review <span aria-hidden="true">→</span></a>
+        </div>
+        <img src="assets/png/Artboard 6.png" alt="No win, no fee illustration" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="container quiz-container">
+        <div class="section-heading quiz-heading">
+          <p class="eyebrow">Get in touch</p>
+          <h2>File a new case</h2>
+          <p>Share a few details so the team can review your enquiry. The form takes about a minute.</p>
+        </div>
+        <div class="form-card">
+          <div class="quiz-progress" aria-hidden="true"><div class="quiz-progress-bar" id="progressBar"></div></div>
+          <p class="progress-info"><span id="stepNum">Step 1</span> of 3</p>
+          <form id="leadForm" novalidate>
+            <section class="step active" data-step="1" aria-labelledby="step-one-title">
+              <h3 id="step-one-title">How were you deceived?</h3>
+              <div class="option-grid">
+                <label class="option"><input type="radio" name="loss_place" value="Transfer to crypto wallet" required><span>Transfer to crypto wallet</span></label>
+                <label class="option"><input type="radio" name="loss_place" value="Bank transfer"><span>Bank transfer</span></label>
+                <label class="option"><input type="radio" name="loss_place" value="To electronic wallet"><span>To electronic wallet</span></label>
+                <label class="option"><input type="radio" name="loss_place" value="P2P transfer (cryptocurrency)"><span>P2P transfer (cryptocurrency)</span></label>
+              </div>
+              <div class="form-nav"><button type="button" class="button button-primary next">Next <span aria-hidden="true">→</span></button></div>
+            </section>
+            <section class="step" data-step="2" aria-labelledby="step-two-title">
+              <h3 id="step-two-title">Indicate the amount of loss</h3>
+              <div class="option-grid">
+                <label class="option"><input type="radio" name="amount" value="Up to 1000 dollars" required><span>Up to 1,000 dollars</span></label>
+                <label class="option"><input type="radio" name="amount" value="From 1000 to 5000 dollars"><span>1,000 to 5,000 dollars</span></label>
+                <label class="option"><input type="radio" name="amount" value="From 5000 and more"><span>5,000 dollars or more</span></label>
+                <label class="option"><input type="radio" name="amount" value="From 10000 and more"><span>10,000 dollars or more</span></label>
+              </div>
+              <div class="form-nav"><button type="button" class="button button-outline prev">Back</button><button type="button" class="button button-primary next">Next <span aria-hidden="true">→</span></button></div>
+            </section>
+            <section class="step" data-step="3" aria-labelledby="step-three-title">
+              <h3 id="step-three-title">How can we contact you?</h3>
+              <div class="contact-fields">
+                <label class="field"><span>First name</span><input type="text" name="name" autocomplete="given-name" placeholder="Your first name" required></label>
+                <label class="field"><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" placeholder="Your last name" required></label>
+                <label class="field full-field"><span>Email</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+                <label class="field full-field"><span>Phone (with country code)</span><input type="tel" name="phone" autocomplete="tel" placeholder="+1 555 123 4567" required></label>
+                <label class="consent full-field"><input type="checkbox" name="consent" required><span>I agree to the <a href="#privacy">privacy information</a> below.</span></label>
+              </div>
+              <div class="form-nav"><button type="button" class="button button-outline prev">Back</button><button type="submit" class="button button-primary submit-button">Submit application</button></div>
+            </section>
+          </form>
+          <p class="form-security">Never provide passwords, verification codes, private keys or wallet recovery phrases.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer" id="policy"><div class="container footer__grid">
-    <div><strong>Moorbridge</strong><br>Legal assistance in fund recovery</div>
-    <div><strong>Contacts</strong><br>E-mail: <a href="mailto:enquiries@moorbridgecyber.com">enquiries@moorbridgecyber.com</a></div>
-    <div><strong>Privacy Policy</strong><p class="muted small">We process data solely to evaluate your case and contact you. Data is not shared with third parties without your consent.</p></div>
-  </div></footer>
+  <footer class="site-footer" id="privacy">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h2>Moorbridge Cyber Security</h2>
+        <p>Moorbridge provides cryptocurrency recovery information and case review services.</p>
+        <img src="assets/svg/4.svg" alt="Moorbridge Cyber" loading="lazy">
+      </div>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <a href="mailto:enquiries@moorbridgecyber.com">enquiries@moorbridgecyber.com</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Newstead+House,+Pelham+Road,+Nottingham,+United+Kingdom,+NG5+1AP" target="_blank" rel="noopener noreferrer">Newstead House, Pelham Road, Nottingham, NG5 1AP</a>
+        <img class="office-image" src="assets/png/Artboard 8.png" alt="Moorbridge office location illustration" loading="lazy">
+      </div>
+      <div class="privacy-copy">
+        <h3>Privacy information</h3>
+        <p>We use the details submitted in this form to assess your enquiry and contact you about it. Please do not include passwords, banking credentials, private keys or wallet recovery phrases.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Moorbridge. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js?v=3"></script>
 </body>
