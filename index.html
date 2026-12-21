@@ -171,8 +171,8 @@
               </label>
               <label class="field"><span>First name</span><input type="text" name="name" autocomplete="given-name" required></label>
               <label class="field"><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" required></label>
-              <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
-              <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" required></label>
+              <label class="field"><span>Email</span><input id="email" type="email" name="email" autocomplete="email" aria-describedby="emailError" required><small class="field-error" id="emailError" hidden></small></label>
+              <label class="field"><span>Phone (include country code)</span><input id="phone" type="tel" name="phone" autocomplete="tel" placeholder="+44 7700 900123" aria-describedby="phoneHelp phoneError" required><small class="field-help" id="phoneHelp">For example, +44 7700 900123</small><small class="field-error" id="phoneError" hidden></small></label>
               <label class="consent full-field"><input type="checkbox" name="consent" required><span>I agree to the <a href="#privacy">privacy information</a>.</span></label>
             </div>
             <div class="form-nav"><button type="submit" class="button button-primary submit-button">Submit case for review <span aria-hidden="true">→</span></button></div>
@@ -216,6 +216,7 @@
     </div>
   </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/libphonenumber-js@1.13.18/bundle/libphonenumber-max.js"></script>
   <script src="script.js?v=3"></script>
 </body>
 </html>

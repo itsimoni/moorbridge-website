@@ -3,12 +3,66 @@
   const form = document.querySelector('#leadForm');
   const toast = document.querySelector('#toast');
   const dialog = document.querySelector('#submitDialog');
+  const emailInput = form.elements.email;
+  const phoneInput = form.elements.phone;
+  const emailError = document.querySelector('#emailError');
+  const phoneError = document.querySelector('#phoneError');
 
   const closeDialog = () => dialog.close();
   document.querySelector('#closeDialog').addEventListener('click', closeDialog);
   document.querySelector('#dialogDone').addEventListener('click', closeDialog);
   dialog.addEventListener('click', event => {
     if (event.target === dialog) closeDialog();
+  });
+
+  const setFieldError = (input, message, errorElement) => {
+    input.setCustomValidity(message);
+    input.setAttribute('aria-invalid', String(Boolean(message)));
+    errorElement.textContent = message;
+    errorElement.hidden = !message;
+    return !message;
+  };
+
+  const validateEmail = () => {
+    const value = emailInput.value.trim();
+    let message = '';
+    if (!value) message = 'Enter your email address.';
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/u.test(value)) {
+      message = 'Enter a valid email address, such as name@example.com.';
+    }
+    return setFieldError(emailInput, message, emailError);
+  };
+
+  const validatePhone = () => {
+    const value = phoneInput.value.trim();
+    let valid = false;
+    if (value && window.libphonenumber?.parsePhoneNumberFromString) {
+      try {
+        const parsedNumber = window.libphonenumber.parsePhoneNumberFromString(value);
+        valid = Boolean(parsedNumber && parsedNumber.isValid());
+      } catch {
+        valid = false;
+      }
+    } else if (value) {
+      const compactNumber = value.replace(/[\s().-]/g, '');
+      valid = /^\+[1-9]\d{7,14}$/.test(compactNumber);
+    }
+
+    const message = !value
+      ? 'Enter your phone number, including its country code.'
+      : valid
+        ? ''
+        : 'Enter a valid international phone number, including its country code.';
+    return setFieldError(phoneInput, message, phoneError);
+  };
+
+  emailInput.addEventListener('blur', validateEmail);
+  phoneInput.addEventListener('blur', validatePhone);
+  emailInput.addEventListener('input', () => {
+    if (emailInput.getAttribute('aria-invalid') === 'true') validateEmail();
+  });
+  phoneInput.addEventListener('input', () => {
+    if (phoneInput.getAttribute('aria-invalid') === 'true') validatePhone();
   });
 
   const notify = message => {
@@ -20,7 +74,9 @@
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (!form.reportValidity()) return;
+    const emailValid = validateEmail();
+    const phoneValid = validatePhone();
+    if (!emailValid || !phoneValid || !form.reportValidity()) return;
 
     const submitButton = form.querySelector('[type="submit"]');
     const originalLabel = submitButton.innerHTML;
