@@ -2,7 +2,14 @@
   const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxqebVXRoebdZW7ZNmh6tyZ0bJVGws0F_gK8gxArde16Ld98PLfLG1txYyuUJLhN2Jw/exec';
   const form = document.querySelector('#leadForm');
   const toast = document.querySelector('#toast');
-  const success = document.querySelector('#submitSuccess');
+  const dialog = document.querySelector('#submitDialog');
+
+  const closeDialog = () => dialog.close();
+  document.querySelector('#closeDialog').addEventListener('click', closeDialog);
+  document.querySelector('#dialogDone').addEventListener('click', closeDialog);
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) closeDialog();
+  });
 
   const notify = message => {
     toast.textContent = message;
@@ -31,8 +38,8 @@
         body: JSON.stringify(data)
       });
       form.reset();
-      form.hidden = true;
-      success.hidden = false;
+      submitButton.disabled = false;
+      dialog.showModal();
     } catch (error) {
       notify('We could not send your application. Please try again.');
       submitButton.disabled = false;

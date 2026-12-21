@@ -147,11 +147,6 @@
           <h2>Tell us what happened</h2>
         </div>
         <div class="form-card">
-          <div class="form-success" id="submitSuccess" role="status" aria-live="polite" hidden>
-            <span class="success-mark" aria-hidden="true">✓</span>
-            <h3>Thank you</h3>
-            <p>Your enquiry has been submitted. A member of the Moorbridge team will review your case and contact you.</p>
-          </div>
           <form id="leadForm" novalidate>
             <div class="contact-fields">
               <label class="field full-field"><span>How were you deceived?</span>
@@ -208,6 +203,18 @@
     <div class="container footer-bottom"><span>© 2026 Moorbridge. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
   </footer>
 
+  <dialog class="submit-dialog" id="submitDialog" aria-labelledby="dialog-title">
+    <div class="dialog-card">
+      <button class="dialog-close" id="closeDialog" type="button" aria-label="Close dialog">×</button>
+      <p class="eyebrow">Enquiry received</p>
+      <h2 id="dialog-title">Dear Client,</h2>
+      <p>Thank you for submitting your enquiry.</p>
+      <p>Please ensure that you check your email regularly, including your spam and junk folders, for further instructions and appointment arrangements.</p>
+      <p>As part of our standard security procedure, <strong>we never contact clients by telephone without prior notice via email.</strong> It is therefore essential that you check your inbox and respond to our correspondence.</p>
+      <p>For a faster response or any additional enquiries, you may contact us directly at <a href="mailto:enquiries@moorbridgecyber.com"><strong>enquiries@moorbridgecyber.com</strong></a>.</p>
+      <button class="button button-primary dialog-done" type="button" id="dialogDone">Close</button>
+    </div>
+  </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js?v=3"></script>
 </body>

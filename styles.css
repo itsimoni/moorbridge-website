@@ -119,11 +119,16 @@ p { margin-bottom: 18px; }
 .consent a { color: var(--white); text-underline-offset: 3px; }
 .submit-button:disabled { cursor: wait; opacity: .7; transform: none; }
 .form-security { margin: 24px 0 0; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18); color: #e2e7f7; font-family: Arial, sans-serif; font-size: .8rem; }
-.form-success[hidden] { display: none; }
-.form-success { padding: 18px 4px; text-align: center; }
-.form-success h3 { margin: 0 0 12px; color: var(--white); font-size: 2rem; text-transform: uppercase; }
-.form-success p { max-width: 560px; margin: 0 auto; color: #e2e7f7; }
-.success-mark { display: grid; width: 58px; height: 58px; place-items: center; margin: 0 auto 20px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; color: var(--white); font-family: Arial, sans-serif; font-size: 1.8rem; }
+.submit-dialog { width: min(650px, calc(100% - 32px)); max-height: calc(100vh - 32px); padding: 0; overflow: auto; border: 0; border-radius: 16px; background: transparent; color: var(--ink); box-shadow: 0 26px 90px rgba(0,0,0,.3); }
+.submit-dialog::backdrop { background: rgba(8, 17, 50, .72); backdrop-filter: blur(4px); }
+.dialog-card { position: relative; padding: clamp(26px, 5vw, 48px); background: var(--white); }
+.dialog-close { position: absolute; top: 16px; right: 18px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: #eef1f7; color: var(--navy); cursor: pointer; font-family: Arial, sans-serif; font-size: 1.7rem; line-height: 1; }
+.dialog-card .eyebrow { padding-right: 38px; }
+.dialog-card h2 { margin-bottom: 20px; font-size: clamp(1.9rem, 5vw, 2.5rem); }
+.dialog-card p:not(.eyebrow) { margin-bottom: 15px; color: var(--muted); font-size: 1.05rem; line-height: 1.6; }
+.dialog-card strong { color: var(--navy); }
+.dialog-card a { color: var(--navy); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.dialog-done { margin-top: 6px; }
 
 .site-footer { padding-top: 70px; background: var(--navy-dark); color: #e7eaf3; }
 .footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 55px; padding-bottom: 55px; }
@@ -187,6 +192,9 @@ p { margin-bottom: 18px; }
   .section-heading > p:last-child { font-size: 1.05rem; }
   .wordmark { width: 130px; height: 80px; }
   .form-card { padding: 20px 16px; border-radius: 13px; }
+  .submit-dialog { border-radius: 12px; }
+  .dialog-card { padding: 30px 22px 24px; }
+  .dialog-card p:not(.eyebrow) { font-size: .98rem; }
   .contact-fields { grid-template-columns: 1fr; }
   .full-field { grid-column: auto; }
   .form-nav { justify-content: stretch; }
