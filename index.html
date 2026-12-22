@@ -8,7 +8,7 @@
   <meta http-equiv="Delegate-CH" content="sec-ch-ua https://ads.trafficjunky.net; sec-ch-ua-arch https://ads.trafficjunky.net; sec-ch-ua-full-version-list https://ads.trafficjunky.net; sec-ch-ua-mobile https://ads.trafficjunky.net; sec-ch-ua-model https://ads.trafficjunky.net; sec-ch-ua-platform https://ads.trafficjunky.net; sec-ch-ua-platform-version https://ads.trafficjunky.net;">
   <title>Moorbridge Cyber | Cryptocurrency Recovery</title>
   <link rel="icon" type="image/svg+xml" href="assets/svg/2.svg">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <header class="site-header">
@@ -150,32 +150,40 @@
         <div class="form-card">
           <form id="leadForm" novalidate>
             <div class="contact-fields">
-              <label class="field full-field"><span>How were you deceived?</span>
-                <select name="loss_place" required>
-                  <option value="">Select the scam you fell victim of</option>
-                  <option value="Investment">Investment</option>
-                  <option value="Romance">Romance</option>
-                  <option value="Mining">Mining</option>
-                  <option value="Staking">Staking</option>
-                  <option value="Rug pull">Rug pull </option>
-                  <option value="Any other plus recovery">Any other plus recovery</option>
-                </select>
-              </label>
+              <input type="hidden" name="loss_place" value="Any">
               <label class="field full-field"><span>Approximate amount lost</span>
                 <select name="amount" required>
                   <option value="">Select an amount</option>
-                  <option value="$0–$20,000">$0–$20k</option>
-                  <option value="$20,000–$50,000">$20k–$50k</option>
-                  <option value="$50,000–$75,000">$50k–$75k</option>
-                  <option value="$75,000–$100,000">$75k–$100k</option>
-                  <option value="$100,000–$200,000">$100k–$200k</option>
-                  <option value="$200,000–$500,000">$200k–$500k</option>
+                  <option value="$0–$20,000">$0–$20,000</option>
+                  <option value="$20,000–$50,000">$20,000–$50,000</option>
+                  <option value="$50,000–$75,000">$50,000–$75,000</option>
+                  <option value="$75,000–$100,000">$75,000–$100,000</option>
+                  <option value="$100,000–$200,000">$100,000–$200,000</option>
+                  <option value="$200,000–$500,000">$200,000–$500,000</option>
                 </select>
               </label>
               <label class="field"><span>First name</span><input type="text" name="name" autocomplete="given-name" required></label>
               <label class="field"><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" required></label>
               <label class="field"><span>Email</span><input id="email" type="email" name="email" autocomplete="email" aria-describedby="emailError" required><small class="field-error" id="emailError" hidden></small></label>
-              <label class="field"><span>Phone (include country code)</span><input id="phone" type="tel" name="phone" autocomplete="tel" placeholder="+44 7700 900123" aria-describedby="phoneHelp phoneError" required><small class="field-help" id="phoneHelp">For example, +44 7700 900123</small><small class="field-error" id="phoneError" hidden></small></label>
+              <div class="field phone-field">
+                <label class="phone-label" for="phone">Phone number</label>
+                <div class="phone-select">
+                  <div class="phone-control" id="phoneControl">
+                    <button class="country-toggle" id="countryToggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="countryMenu" aria-label="Select country calling code">
+                      <img class="country-flag" id="countryFlag" src="https://flagcdn.com/w40/gb.png" srcset="https://flagcdn.com/w80/gb.png 2x" alt="" width="22" height="16">
+                      <span class="country-code" id="countryCode">+44</span>
+                      <span class="country-caret" aria-hidden="true"></span>
+                    </button>
+                    <input id="phone" type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="7400 123456" aria-describedby="phoneHelp phoneError" required>
+                  </div>
+                  <div class="country-menu" id="countryMenu" hidden>
+                    <input class="country-search" id="countrySearch" type="search" placeholder="Search country" aria-label="Search country" aria-controls="countryList" aria-autocomplete="list" autocomplete="off">
+                    <ul class="country-list" id="countryList" role="listbox" aria-label="Country calling codes"></ul>
+                  </div>
+                </div>
+                <small class="field-help" id="phoneHelp">For example, +44 7400 123456</small>
+                <small class="field-error" id="phoneError" hidden></small>
+              </div>
               <label class="consent full-field"><input type="checkbox" name="consent" required><span>I agree to the <a href="#privacy">privacy information</a>.</span></label>
             </div>
             <div class="form-nav"><button type="submit" class="button button-primary submit-button">Submit case for review <span aria-hidden="true">→</span></button></div>
@@ -220,6 +228,6 @@
   </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="https://unpkg.com/libphonenumber-js@1.13.18/bundle/libphonenumber-max.js"></script>
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
