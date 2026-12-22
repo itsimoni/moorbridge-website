@@ -1,5 +1,5 @@
 (() => {
-  const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxqebVXRoebdZW7ZNmh6tyZ0bJVGws0F_gK8gxArde16Ld98PLfLG1txYyuUJLhN2Jw/exec';
+  const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzCrRykY_xwGZ1QwAxHt7cAiTxhzE7lFZFBwgvHuEyXgadloOtOS5tQIUHvpmObOUPIHw/exec';
   const TRACKER_ID = '1000609221';
   const MEMBER_ID = '1009542921';
   const TRACKER_URL = 'https://ads.trafficjunky.net/ct';
